@@ -83,7 +83,7 @@ def _has_valid_fields(request):
 def _is_within_opening_hours(request):
     opens = _to_minutes(OPENING_TIME)
     closes = _to_minutes(CLOSING_TIME)
-    return request.start_minutes >= opens and request.end_minutes < closes
+    return request.start_minutes >= opens and request.end_minutes <= closes
 
 
 def _overlaps(a, b):
