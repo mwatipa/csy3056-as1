@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Virtual environments (must not be submitted)
+venv/
+.venv/
+env/
+
+# Build / CI outputs
+dist/
+build/
+reports/
+*.zip
+
+# Secrets and local config
+.env
+*.pem
+*.key
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
